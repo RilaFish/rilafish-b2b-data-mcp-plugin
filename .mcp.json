@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "rilafish-b2b-data": {
+      "type": "http",
+      "url": "https://mcp.apify.com/?tools=rilafish/us-federal-contracts-grants-mcp,rilafish/apple-podcasts-leads-mcp,rilafish/uk-companies-house-leads-mcp,rilafish/shopify-app-store-leads-mcp,rilafish/academic-research-papers-mcp,rilafish/google-patents-prior-art-mcp,rilafish/sec-form-d-funding-leads-mcp"
+    }
+  }
+}

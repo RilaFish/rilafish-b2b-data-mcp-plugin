@@ -1,0 +1,19 @@
+{
+  "name": "rilafish-b2b-data",
+  "version": "1.0.0",
+  "description": "RilaFish B2B Data MCP Suite: read-only hosted MCP server for US federal contracts and grants, SEC Form D funding, UK Companies House KYB, Google Patents prior art, Apple Podcasts host emails, Shopify App Store leads, and academic papers.",
+  "author": {
+    "name": "RilaFish",
+    "email": "rilafishdata@proton.me",
+    "url": "https://rilafish.github.io/"
+  },
+  "homepage": "https://rilafish.github.io/",
+  "repository": "https://github.com/RilaFish/rilafish-b2b-data-mcp-plugin",
+  "license": "MIT",
+  "keywords": [
+    "rilafish",
+    "rilafish mcp",
+    "rilafish b2b data"
+  ],
+  "logo": "assets/logo.svg"
+}
